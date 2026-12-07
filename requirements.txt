@@ -1,0 +1,19 @@
+# Python 3.12. Versions used to produce the results in the paper.
+# Install PyTorch first with the build that matches your hardware, e.g. for CUDA 12.6:
+#   pip install torch==2.7.1 torchvision==0.22.1 --index-url https://download.pytorch.org/whl/cu126
+torch==2.7.1
+torchvision==0.22.1
+transformers==5.13.0
+scikit-learn==1.4.2
+numpy==1.26.4
+pandas==2.2.2
+scipy==1.13.1
+scikit-image==0.25.2
+matplotlib==3.8.4
+seaborn==0.13.2
+Pillow==11.0.0
+opencv-python-headless==4.11.0.86
+tqdm==4.66.4
+threadpoolctl
+# Needed only to re-run cell segmentation (senescence_classifier/segment_cells.py):
+cellpose==3.1.0
