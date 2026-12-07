@@ -1,0 +1,35 @@
+{
+  "title": "Code for: Leakage-Controlled Multimodal Fusion and Cell-Level Attention for Quantifying Articular Chondrocyte Senescence",
+  "upload_type": "software",
+  "description": "<p>Code for the paper <em>Leakage-Controlled Multimodal Fusion and Cell-Level Attention for Quantifying Articular Chondrocyte Senescence</em>.</p><p>It contains Cellpose cyto2 cell segmentation and extraction of 14 shape and GLCM texture descriptors per cell; three classical classifiers (linear SVM, RBF SVM, Random Forest); three deep baselines (ResNet-18, EfficientNet-B0, DINOv2 linear probe); the two proposed models, SenesFuseNet (gated fusion of DINOv2 image features and cell morphology) and Attention-MIL (cell-level attention and a continuous field senescence burden); grouped 5-fold cross-validation repeated with five seeds, with overlapping fields kept in the same fold; group-bootstrap intervals; and the scripts for the statistics and figures. Summary tables of the runs reported in the paper are included in <code>results/</code>. The microscopy images are available from the corresponding author on request.</p>",
+  "creators": [
+    {
+      "name": "Rajurkar, Chanda Bhalchandra",
+      "affiliation": "School of Electronics Engineering, Vellore Institute of Technology, Chennai, India"
+    },
+    {
+      "name": "Rajagopal, Manoj Kumar",
+      "affiliation": "School of Electronics Engineering, Vellore Institute of Technology, Chennai, India"
+    },
+    {
+      "name": "Namasivayam, Ganesh Pandian",
+      "affiliation": "Institute for Integrated Cell-Material Sciences (iCeMS), Kyoto University, Kyoto, Japan"
+    }
+  ],
+  "license": "MIT",
+  "access_right": "open",
+  "keywords": [
+    "cellular senescence",
+    "chondrocytes",
+    "SA-beta-gal",
+    "bright-field microscopy",
+    "Cellpose",
+    "multimodal fusion",
+    "multiple-instance learning",
+    "attention",
+    "DINOv2",
+    "data leakage",
+    "grouped cross-validation"
+  ],
+  "notes": "Supported by the Department of Science and Technology (DST), India, under the FIST Program (Grant No. SR/FST/ET-I/2022/1079), and a matching grant from VIT University."
+}
