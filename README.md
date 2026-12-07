@@ -131,7 +131,10 @@ or library versions.
 
 ## Citation
 
-Please cite the paper and the archived code (Zenodo DOI: to be added on release).
+Please cite the paper and the archived code:
+
+- Code: https://github.com/ChandaRajurkar/chondrocyte-senescence-fusion-mil
+- Archived release v1.0.0: [doi:10.5281/zenodo.24931422](https://doi.org/10.5281/zenodo.24931422)
 
 ## License
 
